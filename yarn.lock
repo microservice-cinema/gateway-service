@@ -918,20 +918,20 @@
   resolved "https://registry.yarnpkg.com/@lukeed/csprng/-/csprng-1.1.0.tgz#1e3e4bd05c1cc7a0b2ddbd8a03f39f6e4b5e6cfe"
   integrity sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==
 
-"@microservice-cinema/common@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@microservice-cinema/common/-/common-1.2.0.tgz#9e303ea7624213dbaa4cd8a8710a798f13650503"
-  integrity sha512-K4MTlMfjl9v42/idaBRukgvXJ63NQChhuqeY8gXQLV626MchOJgDAskhj5/+erS7AwDPKTzLsU+3IF2lhsfxgg==
+"@microservice-cinema/common@^1.2.2":
+  version "1.2.2"
+  resolved "https://registry.yarnpkg.com/@microservice-cinema/common/-/common-1.2.2.tgz#4a00f305f5052b974e04b75911d00e49772ca36a"
+  integrity sha512-JYglNWhpowbnthUc5C1Vhifxtms/1CGsV/06WqSN3Lstqcly8p4oWqe0sQxvJo+87u3XSPzjXzXiluKDCirk0Q==
   dependencies:
-    "@microservice-cinema/contracts" "^1.2.4"
+    "@microservice-cinema/contracts" "^1.2.10"
     "@nestjs/common" "^11.1.23"
     "@nestjs/config" "^4.0.4"
     "@nestjs/microservices" "^11.1.23"
 
-"@microservice-cinema/contracts@^1.2.4":
-  version "1.2.4"
-  resolved "https://registry.yarnpkg.com/@microservice-cinema/contracts/-/contracts-1.2.4.tgz#3bdc8f734e77b1d05bb3eccd68cbda989b6aadd8"
-  integrity sha512-o0zR5qJSGAof3G7zz6N4BBFfas0OqsGs29LXstdH690u0+eoITpnKDvw+rrPpSR3/0GCQjXbJgCaJBUEcSTJgw==
+"@microservice-cinema/contracts@^1.2.10", "@microservice-cinema/contracts@^1.3.2":
+  version "1.3.2"
+  resolved "https://registry.yarnpkg.com/@microservice-cinema/contracts/-/contracts-1.3.2.tgz#e33a1c8c02a3297f6399e26338d44756ea9e1120"
+  integrity sha512-iFsRffUYICewrBwJSOVVPSU3SCYD1bmbuxnx7oCEUZI7eQz7sdWoMvs/+5ip8RpkFQ6o94horUvH3hwilGIbqw==
   dependencies:
     "@nestjs/microservices" "12.0.3"
     rxjs "^7.8.2"
@@ -1103,9 +1103,9 @@
     tslib "2.8.1"
 
 "@nestjs/common@^11.1.23":
-  version "11.2.11"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.11.tgz#43ba2a12aee3e218b80209fb3f36daa86c818553"
-  integrity sha512-gf7/tdd6PgN3gBjOOlQ0FJYgFBgU2Obsdfx+2sM1vjEsdCXN6IGfBQ+PTr7NFXgWPDT/saq63rqE4kMNepTesw==
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-11.2.14.tgz#f6f579aff96738221acc2c3572c52eceaaf9437f"
+  integrity sha512-bsj9gPWe0nPp4Pdl6wd0BA2WKY29cXQDUCnCyq0x8Rs/9xvlMhwu3wmqkluQxi/0OALmryBx6/zGq723athmPw==
   dependencies:
     uid "2.0.2"
     file-type "21.3.4"
@@ -1147,9 +1147,9 @@
     tslib "2.8.1"
 
 "@nestjs/microservices@^11.1.23":
-  version "11.2.11"
-  resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-11.2.11.tgz#cea6233bbaf578be85f5a4184124056ebfcf5e5c"
-  integrity sha512-OjGnoeN6eFb2TaqxQZ2XnR6oVIIjp0RZJRSXx6MRddVxrVtmKqLRgML0v9yJo7mb5FrjnCK5NpTKXfxrj6MRrQ==
+  version "11.2.14"
+  resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-11.2.14.tgz#c94f6ab04caecb8fca88c8652018b04c8451553e"
+  integrity sha512-0rcF1/XNlvPA1Qe1mtL1+ZYxBhznrAWIFHJAupKfJsj5B5NLQcFaHsmWj5CgWs8Cvk7S00S6xANodCgKGZeTFw==
   dependencies:
     iterare "1.2.1"
     tslib "2.8.1"
@@ -2223,6 +2223,11 @@
   version "0.3.0"
   resolved "https://registry.yarnpkg.com/@tokenizer/token/-/token-0.3.0.tgz#fe98a93fe789247e998c75e74e9c7c63217aa276"
   integrity sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==
+
+"@tokenizer/token@^1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@tokenizer/token/-/token-1.0.0.tgz#fcff872d51846d5d4c6a0d9bf87597c3c8296e34"
+  integrity sha512-Tjk9lFJpKHumVDx+AnOG4JZcdIiD2gbuJxDxaaS+5RJc3uM7vlxrH8UxTMehO1wg6JARkcohRqaECQ3vyw39gw==
 
 "@trivago/prettier-plugin-sort-imports@^5.2.2":
   version "5.2.2"
@@ -6502,12 +6507,19 @@ strip-json-comments@^3.1.1:
   resolved "https://registry.yarnpkg.com/strip-json-comments/-/strip-json-comments-3.1.1.tgz#31f1281b3832630434831c310c01cccda8cbe006"
   integrity sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==
 
-strtok3@^10.2.0, strtok3@^10.3.4:
+strtok3@^10.2.0:
   version "10.7.0"
   resolved "https://registry.yarnpkg.com/strtok3/-/strtok3-10.7.0.tgz#ac787dce30c69b5ff972f36b704eeb561b1c22e4"
   integrity sha512-iAqrCpp7UXD2FZiHWhLXqdJ6CmNeVzRkkHAyyhhKMVtbVm2KtPX3D/bJNonvtcyLTHS4rwqP2pz9fsjK1K4z0Q==
   dependencies:
     "@tokenizer/token" "^0.3.0"
+
+strtok3@^10.3.4:
+  version "10.10.1"
+  resolved "https://registry.yarnpkg.com/strtok3/-/strtok3-10.10.1.tgz#a21ce9f82a3df8564ec3887e1c23542bff37f0e5"
+  integrity sha512-uuXU2KlNtsS0DzVX2XrWkinJexA8aKUORvf4h1sbejC8YB572RgXo5iwo3hK/io/dEp77eR2101wHZF3Tm2z9A==
+  dependencies:
+    "@tokenizer/token" "^1.0.0"
 
 superagent@^10.4.1:
   version "10.4.2"
@@ -6672,13 +6684,22 @@ toidentifier@~1.0.1:
   resolved "https://registry.yarnpkg.com/toidentifier/-/toidentifier-1.0.1.tgz#3be34321a88a820ed1bd80dfaa33e479fbb8dd35"
   integrity sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==
 
-token-types@^6.0.0, token-types@^6.1.1:
+token-types@^6.0.0:
   version "6.2.0"
   resolved "https://registry.yarnpkg.com/token-types/-/token-types-6.2.0.tgz#0c32d85bb7918555e20c9002f2abcd4e7fe74fa5"
   integrity sha512-s9euYHM//T3loJtbNUYdbAzsMlvKBeRS+XCLFy+UGosMQH19Hwjap5k19i4PPAEJJBsVIpMpVTxl4fIqCuNfUg==
   dependencies:
     "@borewit/text-codec" "^0.2.3"
     "@tokenizer/token" "^0.3.0"
+    ieee754 "^1.2.1"
+
+token-types@^6.1.1:
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/token-types/-/token-types-6.2.1.tgz#9aa94504b63d90f91295297707d72e54e6fff89e"
+  integrity sha512-FxXI5//am2o0yQYSKpBU+suNWz6sQOL4Mtx8joVCQ506nnf8V/S/l+9iSH2FwDLK4EyHHf0eVv6U3P6okpKWdw==
+  dependencies:
+    "@borewit/text-codec" "^0.2.3"
+    "@tokenizer/token" "^1.0.0"
     ieee754 "^1.2.1"
 
 ts-api-utils@^2.5.0:
@@ -6729,10 +6750,10 @@ ts-node@^10.9.2:
     v8-compile-cache-lib "^3.0.1"
     yn "3.1.1"
 
-ts-poet@^6.12.0:
-  version "6.12.0"
-  resolved "https://registry.yarnpkg.com/ts-poet/-/ts-poet-6.12.0.tgz#f28eb91778fdff8e1b264600c7ddddb40cd39d84"
-  integrity sha512-xo+iRNMWqyvXpFTaOAvLPA5QAWO6TZrSUs5s4Odaya3epqofBu/fMLHEWl8jPmjhA0s9sgj9sNvF1BmaQlmQkA==
+ts-poet@^6.12.1:
+  version "6.12.1"
+  resolved "https://registry.yarnpkg.com/ts-poet/-/ts-poet-6.12.1.tgz#b50104a148e15af91bf9086db12d307dcf5d7cf8"
+  integrity sha512-N/5xnO/ugx3C9Wfibfnkv48dyzn8iNce1kuhh8tpDG7bDfij4H7agPBKyxAKU6v4VfRvQZEulmSVinvGT2Qmwg==
   dependencies:
     dprint-node "^1.0.8"
 
@@ -6744,13 +6765,13 @@ ts-proto-descriptors@2.1.0:
     "@bufbuild/protobuf" "^2.0.0"
 
 ts-proto@^2.11.2:
-  version "2.18.4"
-  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.18.4.tgz#2114346a98e5891803df8829f6210ac53f9c17e8"
-  integrity sha512-dj2e/X08jbKWIugOIox2FOzeL0/0Q3LP59LjNtMUk0Xa4XwZkzBWw1TRWzBRyUsIei20O2sGYcnx+11QoRpCAA==
+  version "2.25.0"
+  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.25.0.tgz#5b0a2d843b3ad80f160ced6f1ccf2be077c0fc23"
+  integrity sha512-bnowaTQKs3FxeOVAZlM/4WVKojRHDUTUuAHruL8OMtq4PIGeEF7rT/iwUEtP6KIWS4NsloTabnKk5Ma55fxZPg==
   dependencies:
     "@bufbuild/protobuf" "^2.14.1"
     case-anything "^2.1.13"
-    ts-poet "^6.12.0"
+    ts-poet "^6.12.1"
     ts-proto-descriptors "2.1.0"
 
 tsconfig-paths-webpack-plugin@4.2.0:

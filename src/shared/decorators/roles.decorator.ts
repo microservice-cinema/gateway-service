@@ -1,5 +1,6 @@
-import type { Role } from '@microservice-cinema/contracts/gen/ts/account'
 import { SetMetadata } from '@nestjs/common'
+
+import { Role } from '../guards'
 
 export const ROLES_KEY = 'required_roles'
 

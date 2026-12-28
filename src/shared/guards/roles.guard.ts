@@ -1,4 +1,3 @@
-import type { Role } from '@microservice-cinema/contracts/gen/ts/account'
 import {
 	CanActivate,
 	ExecutionContext,
@@ -7,9 +6,15 @@ import {
 	NotFoundException
 } from '@nestjs/common'
 import { Reflector } from '@nestjs/core'
+import { AccountClientGrpc } from 'src/modules/account/account.grpc'
 
-import { AccountClientGrpc } from '../../modules/account/account.grpc'
 import { ROLES_KEY } from '../decorators'
+
+export enum Role {
+	USER = 0,
+	ADMIN = 1,
+	UNRECOGNIZED = -1
+}
 
 @Injectable()
 export class RolesGuard implements CanActivate {
@@ -40,7 +45,7 @@ export class RolesGuard implements CanActivate {
 
 		if (!required.includes(account.role))
 			throw new ForbiddenException(
-				'You do not have permission to access this resource.'
+				'You do not have permission to access this resource'
 			)
 
 		return true
